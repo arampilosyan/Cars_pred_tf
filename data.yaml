@@ -1,0 +1,6 @@
+train: /Users/arampilosyan/Desktop/ml_16-40/Cars_pred_tf/train/images
+val: /Users/arampilosyan/Desktop/ml_16-40/Cars_pred_tf/valid/images
+test: /Users/arampilosyan/Desktop/ml_16-40/Cars_pred_tf/test/images
+
+nc: 1
+names: ['car']
